@@ -1,3 +1,4 @@
+```
 Zen-Commit/
 ├── demo.py           평가용 시뮬레이터 (Git 없이 작동)
 ├── install.py        [실제 구현] Git Hook 자동 설치 스크립트
@@ -5,6 +6,7 @@ Zen-Commit/
 └── src/
     ├── zen_guard.py  심박수 판단 및 차단 로직 
     └── bio_api.py    생체 신호 데이터 처리 모듈
+```
 "개발자의 심리적/신체적 상태는 코드의 **품질**과 직결됩니다. 특히 마감 압박이나 스트레스 상황에서 작성된 코드는 논리적 오류(Bug)를 포함할 확률이 매우 높습니다. 이 프로젝트는 단순한 코드 검사를 넘어, 개발자의 생체 신호(심박수)를 분석하여 평온한 상태에서만 배포(Push)를 허용함으로써, 감정적인 실수로 인한 프로덕션 장애를 원천 차단하는 **'생체학적 안전장치'**를 구축하고자 기획했습니다.
 # Zen-Commit: The Biological Firewall
 
@@ -37,4 +39,25 @@ python demo.py
 3. 무한 루프:
    처음엔 심박수를 계속 체크하느라 프로그램이 안 꺼지는 버그가 있었는데, `sys.exit()`으로 명확하게 종료 시점을 잡아서 해결했습니다.
 4. 처음에 생각한 코드는 웨어러블 데이터를 받아서 실시간으로 만드는 프로그램이었는데 git이 설치가 안 되어 있으면 안되서
+
    그냥 demo.py 만들어서 진행했습니다.
+
+
+
+```
+![README md-Zen-Commit-VisualStudioCode2025-12-1415-03-01-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1c892e2f-e78c-4171-9a5e-6c1837f0c2e7)
+
+![화면 캡처 2025-12-14 150546](https://github.com/user-attachments/assets/0628d6b4-5404-4775-813d-d87072caa3cf)
+![화면 캡처 2025-12-14 150604](https://github.com/user-attachments/assets/b0674891-8728-4385-baf4-b856939ecc80)
+
+```
+
+
+
+
+
+
+
+
+
+
